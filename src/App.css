@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+
+.search {
+  margin-bottom: 20px;
+}
+
+.search input {
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  margin-right: 10px;
+  width: 200px;
+  outline: none;
+}
+
+.search button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 25px;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+
+.search button:hover {
+  background: #333;
+}
+
+.card {
+  width: 280px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  border-radius: 25px;
+  color: white;
+  text-align: center;
+  backdrop-filter: blur(15px);
+}
+
+.city {
+  margin-bottom: 10px;
+}
+
+.temp {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.condition {
+  font-size: 18px;
+}
+
+.icon img {
+  width: 120px;
+  display: block;
+  margin: 0 auto;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.detail-box {
+  text-align: center;
+}
+
+.detail-box span {
+  font-size: 20px;
+}
+
+.loader {
+  color: white;
+  font-size: 18px;
+}
+
+.rain {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: url('https://i.imgur.com/7xP8zIY.png');
+  background-repeat: repeat;
+  animation: rain 0.5s linear infinite;
+  opacity: 0.4;
+}
+
+@keyframes rain {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 100%; }
+}
